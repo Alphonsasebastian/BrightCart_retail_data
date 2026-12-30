@@ -1,0 +1,67 @@
+
+# ==========================================
+# BRIGHTCART - SALES DATA ENGINEERING PROJECT
+# ==========================================
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+
+# Generated datasets - Bronze
+data/bronze/
+
+# Generated datasets - Silver
+data/silver/
+
+# Quarantined records
+data/quarantine/
+
+# Data quality reports
+data/quality_reports/
+
+# Incremental generated data
+data/incremental_source/
+
+# Source CSV datasets
+data/source/*.csv
+
+# Generated Parquet files
+*.parquet
+
+# Power BI temporary files
+**/.pbi/
+**/cache.abf
+**/localSettings.json
+
+# Exclude all PBIX dashboards by default
+*.pbix
+
+# Include only the verified final dashboard
+!/Final Sales_Dashboard_Submission .pbix
+
+# Temporary archives
+*.zip
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# VS Code temporary settings
+.vscode/
+
+# Old Git history backup
+.git_old/
